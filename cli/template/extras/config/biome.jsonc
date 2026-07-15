@@ -17,6 +17,9 @@
       },
     },
   },
+  "files": {
+    "includes": ["**", "!**/generated"]
+  },
   "formatter": {
     "enabled": true,
   },
